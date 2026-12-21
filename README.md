@@ -42,3 +42,34 @@ saucedemo-qa-automation/
 ├── conftest.py             # Setup/teardown do WebDriver e hook de screenshot
 ├── pytest.ini              # Configurações padrão de execução e relatório
 └── requirements.txt        # Dependências do projeto
+```
+
+## Como Executar
+
+1. Clone o repositório:
+   ```bash
+   git clone [https://github.com/paulabizarro/saucedemo-qa-automation.git](https://github.com/paulabizarro/saucedemo-qa-automation.git)
+   cd saucedemo-qa-automation
+   ```
+
+2. Instale as dependências:
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+3. Execute a suíte de testes:
+   ```bash
+   pytest
+   ```
+
+4. Abra o relatório gerado em `reports/report.html` no navegador.
+
+## Resultados
+
+Execução local validada com **4/4 testes aprovados** (`00:00:25`) e geração automática do relatório em `reports/report.html`.
+
+![Relatório PyTest HTML](reports/report_preview.jpeg)
+
+## Melhorias Futuras
+- Integração contínua (CI/CD) com **GitHub Actions** para execução automática a cada *push*.
+- Avaliação de migração ou complemento de relatórios com **Allure Report**.
